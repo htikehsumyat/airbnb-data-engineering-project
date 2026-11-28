@@ -1,0 +1,46 @@
+==================== 2026-11-26T14:01:10.092205Z | 01a21829-00c5-7693-9c9c-42ccfa084559 ====================
+14:01:10.093188 [info ]: Installing dbt project and profile setup
+14:01:10.160442 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+14:01:10.164133 [info ]: Success Project created successfully!
+14:01:10.168054 [info ]: Info Project name: jaffle_shop
+14:01:10.168305 [info ]: Info Project directory: jaffle_shop
+14:01:38.906183 [info ]: Info Setting up your profile...
+14:01:38.913560 [info ]: Loading ~/.dbt/profiles.yml
+14:01:38.964554 [info ]: Profile 'jaffle_shop' already exists. You can choose how to proceed.
+14:01:45.693884 [info ]: Info Creating new profile...
+14:05:12.621507 [info ]: Info Backup created at C:\Users\Asus\.dbt\profiles.yml.bkp
+14:05:12.631505 [info ]: Success Profile written to C:\Users\Asus\.dbt\profiles.yml
+14:05:12.634596 [info ]: Validating profile inputs, adapters, and connection
+
+14:05:12.636563 [info ]: dbt 2.0.9
+14:05:12.649936 [info ]: Started loading project
+14:05:12.755455 [info ]: Loading ~/.dbt/profiles.yml
+14:05:12.784423 [info ]: Finished loading project [  0.13s]
+14:05:12.801931 [info ]: Started debugging
+14:05:12.803442 [info ]: Debugging profile: dev
+14:05:12.804381 [info ]: Debugging dbt version: 2.0.9
+14:05:12.805002 [info ]: Debugging platform: windows x86_64 (windows)
+14:05:12.806302 [info ]: Debugging adapter type: snowflake (remote)
+14:05:12.893878 [info ]: Debugging dependencies:
+  git: OK
+14:05:12.909424 [info ]: Debugging connection:
+  "account": "ZNWOGGL-MI76364",
+  "user": "HtikeHsuMyat",
+  "database": "AIRBNB",
+  "warehouse": "COMPUTE_WH",
+  "schema": "dbt_schema",
+  "role": "ACCOUNTADMIN"
+14:05:12.941897 [debug]: Snowflake driver resolved: snowflake 0.21.0.dev+dbt0.21.18
+14:05:14.501667 [info ]: Debugging connection test: ERROR
+14:05:14.508151 [info ]: Finished debugging [  1.71s]
+14:05:14.516552 [error]: [AuthenticationFailed (dbt1011)]: dbt was unable to connect to the database configured for the `snowflake` adapter.
+The following error was returned:
+
+[Snowflake] 390100 (08004): Incorrect username or password was specified. [c0236d8b-e561-425f-a754-2733a7606394]
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/core/connect-data-platform/connection-profiles
+14:05:14.519061 [info ]: New version available 2.0.13 (run `dbt system update`)
+14:05:14.973634 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [4m 5s]
